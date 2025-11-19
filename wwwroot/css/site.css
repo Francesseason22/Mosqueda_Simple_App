@@ -1,0 +1,17 @@
+/* Custom styles */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.display-4 {
+    color: #850E35;
+}
+
+.btn-primary {
+    background-color: #EE6983;
+    border-color: #EE6983;
+}
+
+.about-title {
+    color: #850E35; 
+}
